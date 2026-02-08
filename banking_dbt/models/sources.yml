@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw                # Space after the dash is REQUIRED
+    database: banking
+    schema: raw
+    tables:
+      - name: customers      # Space after the dash is REQUIRED
+      - name: accounts       # Added 'accounts' so stg_accounts can find it
+      - name: transactions
